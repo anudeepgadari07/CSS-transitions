@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=!, initial-scale=1.0">
+    <title>Document</title>
+   
+    <style>
+        body{
+            margin: 0;
+            background-image: linear-gradient(to right, #ff58338a, #33ff5896, #3358ff94);
+        }
+        *{
+            margin: 0;
+        }
+      
+        .nav-bar{
+            background-color: lightgray;
+            width: 100%;
+            height: 50px; 
+        }
+        .main-h{
+            display: inline-block;
+            width: 50%;
+            padding: 10px 20px;
+            transition: all;
+        }
+        
+      
+        .menu{
+            display: inline-block;
+            margin-left: 5%;
+            padding: 10px 15px;
+            position: relative;
+
+            
+        }
+        .drop,.drop-2,.drop-3{
+            display: none;
+            position: absolute;
+            min-width: 150px;
+            background-color: snow;
+            z-index: 1;
+            top: 100%;
+            left: 0;
+
+        }
+        .drop>a,.drop-2>a,.drop-3>a{
+            display: block;
+            padding: 10px 15px;
+            text-decoration: none;
+            color: black;
+        }
+        .menu:hover,.menu:hover,.menu:hover{
+            background-color: rgba(255, 0, 0, 0.713);
+            color: white;
+        }
+        .menu:hover .drop,.menu:hover .drop-2,.menu:hover .drop-3{
+            display: block;
+
+        }
+        .home{
+            background-color: #2b303a;
+            height: 300px;
+            width: 100%;
+        }
+        .home>.l2{
+            padding-top: 80px ;
+            padding-left: 40%;
+            color: white;
+        }
+        .drop-p{
+            opacity: 0;
+            width: 50%;
+            height: 100px;
+            padding-top: 20px;
+            margin-left: 26% ;
+            border-radius: 20px;
+            transition:all 2s ease-in;
+            transition-delay: 1ms;
+
+        }
+        .home:hover .drop-p{
+            opacity: 1;
+            width: 50%;
+            height: 100px;
+            color: black;
+            background-color: rgba(255, 166, 0, 0.63);
+        }
+        .boxes{
+            margin: 30px 0 0 35%;
+        }
+        .box1{
+            background-color: orange;
+            height: 100px;
+            width: 100px;
+            display: inline-block;
+            transform: rotateY(70deg);
+            transition: transform 50ms ease-in-out; 
+        }
+        .box2{
+            background-color: skyblue;
+            height: 100px;
+            width: 100px;
+            display: inline-block;
+            transform: rotateY(70deg);
+            transition: transform 50ms ease-in-out;  
+        }
+        .box3{
+            background-color: chartreuse;
+            height: 100px;
+            width: 100px;
+            display: inline-block;
+            transform: rotateY(70deg);
+            transition: transform 50ms ease-in-out; 
+        }
+        .sos{
+            padding: 30px 0 0 20px;
+        }
+        .boxes h3{
+            opacity: 0;
+        }
+        .box2:hover .sos,.box1:hover .sos,.box3:hover .sos{
+            opacity: 1;
+        }
+       
+        .box1:hover,.box2:hover,.box3:hover{
+            transform: rotate(-20deg);
+            
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        
+            <h2 class="main-h">CSS Transitions</h2>
+      
+
+        <div class="menu">
+            <span class="btn1">Tutorials</span>
+            <div class="drop">
+                <a href="https://www.w3schools.com/html/default.asp">Learn HTML</a>
+                <a href="https://www.w3schools.com/css/default.asp">Learn CSS</a>
+                <a href="https://www.w3schools.com/js/default.asp">Learn JavaScript</a>
+                <a href="https://www.w3schools.com/python/default.asp">Learn Python</a>
+            </div>
+        </div>
+
+        <div class="menu">
+            <span class="btn2">Exercises</span>
+            <div class="drop-2">
+                <a href="https://www.w3schools.com/html/html_exercises.asp">HTML & CSS</a>
+                <a href="https://www.w3schools.com/js/js_exercises.asp">JavaScript</a>
+                <a href="https://www.w3schools.com/mysql/mysql_exercises.asp">Backend</a>
+                <a href="https://www.w3schools.com/dsa/dsa_exercises.php">Data Analytics</a>
+            </div>
+        </div>
+
+        <div class="menu">
+            <span class="btn3">Services</span>
+            <div class="drop-3">
+                <a href="https://www.w3schools.com/tutorials/index.php">Free Tutorials</a>
+                <a href="https://www.w3schools.com/exercises/index.php">Free Exercises</a>
+                <a href="https://www.w3schools.com/references/index.php">References</a>
+                <a href="https://campus.w3schools.com/en-in/collections/certifications">Get Certified</a>
+            </div>
+        </div>
+    </div>
+    <div class="home">
+        <h1 class="l2">Learn To Code</h1>
+        <div class="drop-p">
+        <p><center>Learning to code is one of the most valuable skills you can develop in today's digital world.
+            Coding is not just about writing lines of instructions; it is about solving problems, building creativity, and shaping the future.
+            When you learn to code, you gain the power to create websites, apps, games, and intelligent systems that millions of people can use every day.</center></p>
+        </div>
+        <h4 style="color: white; padding-left: 43%;">HOVER HERE!🥳!</h4>
+    </div>
+    <div class="boxes">
+        <div class="box1">
+            <h3 class="sos">know</h3>
+        </div>
+        <div class="box2">
+            <h3 class="sos">your</h3>
+        </div>
+        <div class="box3">
+            <h3 class="sos">Strength</h3>
+        </div>
+    </div>
+    
+</body>
+</html>
